@@ -15,8 +15,8 @@
 
 
                                                       ----- --Componentes-- -----
-* Eduardo santana dos santos
-* Rhassan Rodrigues Santos
+* Eduardo Santana dos santos
+* [Rhassan Rodrigues Santos](https://github.com/Rhassancoding)
 *
 *
 *
