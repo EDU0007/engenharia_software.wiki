@@ -17,7 +17,7 @@
                                                       ----- --Componentes-- -----
 * [Eduardo Santana dos santos](https://github.com/EDU0007)
 * [Rhassan Rodrigues Santos](https://github.com/Rhassancoding)
-*
+* [Ismael Aquino Castelo Branco](https://github.com/aquino-mael)
 *
 *
 *
