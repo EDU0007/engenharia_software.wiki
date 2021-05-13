@@ -1,4 +1,4 @@
-![](https://image.slidesharecdn.com/aula15pps-170505151247/95/modelos-de-processo-de-software-parte-1-3-638.jpg?cb=1493997210)
+![](https://slideplayer.com.br/slide/4306735/14/images/3/Modelos+de+Processos+de+Software.jpg)![](https://image.slidesharecdn.com/aula15pps-170505151247/95/modelos-de-processo-de-software-parte-1-3-638.jpg?cb=1493997210)
 
 Cada modelo representa cada abordagem usada para a criação do software. Os modelos de processo são: modelo em cascata; desenvolvimento evolucionário, espiral, incremental, RAD, desenvolvimento formal de sistemas; desenvolvimento orientado a reuso; modelo em v, modelo do processo unificado, modelo Praxis.
 
