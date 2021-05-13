@@ -8,8 +8,8 @@
 # Disciplina: Engenharia de Software/WYF0522
 ## Profº [PAULO HENRIQUE SOUSA BARBOSA](https://github.com/agenteph)
     
-- [ ]   [O que é Engenharia de Software](https://guiadoestudante.abril.com.br/profissoes/engenharia-de-software/)
-- [ ]   [Etapas e Processos de Desenvolvimento](https://www.devmedia.com.br/atividades-basicas-ao-processo-de-desenvolvimento-de-software/5413)
+- [ ]   [O que é Engenharia de Software]()
+- [ ]   [Etapas e Processos de Desenvolvimento]()
 - [ ]   [Modelos de Processo de Software]()
 - [ ]   [Requisitos de Software e Engenharia de Requisitos]() 
 
