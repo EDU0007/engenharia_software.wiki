@@ -11,7 +11,7 @@
 - [ ]   [O que é Engenharia de Software](https://github.com/EDU0007/engenharia_software/wiki/--O-que-%C3%A9-Engenharia-de-Software--)
 - [ ]   [Etapas e Processos de Desenvolvimento](https://github.com/EDU0007/engenharia_software/wiki/_new)
 - [ ]   [Modelos de Processo de Software](https://github.com/EDU0007/engenharia_software/wiki/Modelos-de-Processo-de-Softwares)
-- [ ]   [Requisitos de Software e Engenharia de Requisitos]() 
+- [ ]   [Requisitos de Software e Engenharia de Requisitos](https://github.com/EDU0007/engenharia_software/wiki/Requisitos-de-Software-e-Engenharia-de-Requisitos) 
 
 
                                                       ----- --Componentes-- -----
