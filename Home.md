@@ -14,7 +14,7 @@
 - [ ]   [Requisitos de Software e Engenharia de Requisitos]() 
 
 
-                                                           ----- --Componentes-- -----
+                                                      ----- --Componentes-- -----
 * Eduardo santana dos santos
 * Rhassan Rodrigues Santos
 *
