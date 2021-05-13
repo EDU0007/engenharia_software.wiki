@@ -1,4 +1,4 @@
-# Welcome to the engenharia_software(Sem Grupos) wiki!
+# # Welcome to the engenharia_software(Sem Grupos) wiki!
 
 ![Facimp](https://d3pwz8qrais8b7.cloudfront.net/portal-wyden/public/logo/logo-facimp-2020.png?T1NqKWb39XSnLnhy2PWNESzu8QCbaDja)
 
@@ -19,7 +19,7 @@
 * [Rhassan Rodrigues Santos](https://github.com/Rhassancoding)
 * [Ismael Aquino Castelo Branco](https://github.com/aquino-mael)
 * [Geovany Fonseca De Souza](https://github.com/geovany03)
-*
+* [Gustavo Fernandes Ferreira](https://github.com/ffgusttavo)
 *
 
 
