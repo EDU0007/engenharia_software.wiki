@@ -21,7 +21,7 @@
 * [Ismael Aquino Castelo Branco](https://github.com/aquino-mael)
 * [Geovany Fonseca De Souza](https://github.com/geovany03)
 * [Gustavo Fernandes Ferreira](https://github.com/ffgusttavo)
-*
+* [Igor Nascimento Rodrigues](https://github.com/hygorr23)
 
 >OBS:Trabalho a fins de Obter Nota
 
