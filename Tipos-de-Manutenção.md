@@ -1,13 +1,41 @@
 # Tipos de Manutenção
 
-## Corretivas
-Bastante comum em todos os tipos de software, a manutenção corretiva tem a clara finalidade de promover correções em bugs ou qualquer elemento do código que não esteja funcionando de maneira satisfatória. São falhas existentes desde as primeiras etapas de engenharia e que, por motivos diversos, só foram identificadas após a entrega.
+![](http://www.leandromtr.com/wp-content/uploads/2019/05/img-tipos-de-manutencao-de-software.png)
 
-Como as correções englobam problemas de qualquer nível de complexidade, a manutenção pode significar um botão que não funciona ou uma grave brecha de segurança que vulnerabiliza por completo o ambiente computacional, sujeitando o cliente a sofrer ataques de ransomware, DdoS (Distributed Denial of Service) etc.
+## Corretiva
+* Modificações no software para corrigir defeitos
+* Ex: defeitos em requisitos, projeto, código… 
+* Devido a sua natureza “ad hoc”, pode gerar
+outros problemas como aumento de
+complexidade e outros efeitos cascatas.
 
-Entre os principais sistemas operacionais, por exemplo, o Debian (distribuição baseada em Linux) se caracteriza pela alta estabilidade. Ele recebe pouquíssimas atualizações em comparação ao Windows 10, que é instável (portanto mais suscetível a falhas) e muito visado por invasores.
+## Adaptativa
+* Adaptações para manter o software usável
+devido às alterações no ambiente externo. 
+* Ocorre pois ambiente está em constante
+evolução, mesmo quando defeitos não existem.
+* Ex: alteração no SO, BD, servidor, compilador,
+bibliotecas, frameworks, hardware…
+* Se SO é atualizado, mudanças podem ser realizadas
+no software para acomodar o novo SO.
 
-## Adaptativas
-Modificações adaptativas são necessárias quando o software tem de cumprir novos requisitos. Esses requisitos são decorrentes de mudanças no ambiente em que o programa é executado, do surgimento de ameaças cibernéticas e de leis ou normas técnicas nas quais ele se enquadra, por exemplo.Este último cenário nos ilustra muito bem o conceito de manutenção adaptativa. Nas instituições financeiras que atuam junto ao Banco Central do Brasil, foi criada, em 2018, a Resolução Bacen 4658, que estabelece políticas e padrões de segurança. Logo, podemos imaginar a quantidade de sistemas que receberam atualizações adaptativas nesse sentido.
+## Perfectiva (ou Evolutiva)
+* Modificações para fornecer melhorias aos
+usuários. 
+* Expande os requisitos do sistema.
+* Quando o software se torna útil, os usuários
+solicitam melhorias além do escopo inicial.
+* Ex: novas funcionalidades.
 
-## 
+## Preventiva
+* Modificações no software para prevenir potenciais
+problemas no futuro.
+* Lida com o deterioramento de estruturas, previne
+falhas e melhora a manutenibilidade.
+* Torna os programas mais fáceis de entender e
+facilita trabalhos de manutenção futuros.
+* Ex: reestruturação de código, otimização de código,
+refatoração, atualização de documentação…
+
+## Manutenibilidade 
+Em engenharia de software, manutenibilidade é um aspecto da qualidade de software que se refere à facilidade de um software de ser modificado a fim de corrigir defeitos, adequar-se a novos requisitos, aumentar a suportabilidade ou se adequar a um ambiente novo.
