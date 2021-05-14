@@ -23,7 +23,7 @@
 * [Geovany Fonseca De Souza](https://github.com/geovany03)
 * [Gustavo Fernandes Ferreira](https://github.com/ffgusttavo)
 * [Igor Nascimento Rodrigues](https://github.com/hygorr23)
-* []()
+* [Isaque Silva de Sousa](https://github.com/isaquesil)
 
 >OBS:Trabalho a fins de Obter Nota
 
