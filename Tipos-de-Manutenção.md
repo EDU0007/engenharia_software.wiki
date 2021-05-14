@@ -1,9 +1,13 @@
 # Tipos de Manutenção
 
 ## Corretivas
-Como o nome diz, tem como objetivo solucionar defeitos encontrados no software. Os problemas de funcionalidade são comuns e em alguns casos devem ser corrigidos de forma emergencial. Mesmo que equipe de desenvolvimento utilize as melhores técnicas e etapas de testes, os problemas poderão acontecer.
+Bastante comum em todos os tipos de software, a manutenção corretiva tem a clara finalidade de promover correções em bugs ou qualquer elemento do código que não esteja funcionando de maneira satisfatória. São falhas existentes desde as primeiras etapas de engenharia e que, por motivos diversos, só foram identificadas após a entrega.
+
+Como as correções englobam problemas de qualquer nível de complexidade, a manutenção pode significar um botão que não funciona ou uma grave brecha de segurança que vulnerabiliza por completo o ambiente computacional, sujeitando o cliente a sofrer ataques de ransomware, DdoS (Distributed Denial of Service) etc.
+
+Entre os principais sistemas operacionais, por exemplo, o Debian (distribuição baseada em Linux) se caracteriza pela alta estabilidade. Ele recebe pouquíssimas atualizações em comparação ao Windows 10, que é instável (portanto mais suscetível a falhas) e muito visado por invasores.
 
 ## Adaptativas
-São alterações que visam adaptar o software a uma nova regra de negócio. Ou seja, tem a finalidade de adequar o sistema ao ambiente no qual está inserido. Por exemplo, antes da reforma trabalhista, um sistema de Recursos Humanos não permitia parcelar as férias em três vezes. Com a mudança da lei, isso passou a ser permitido, e o sistema teve que se adequar a esse cenário.
+Modificações adaptativas são necessárias quando o software tem de cumprir novos requisitos. Esses requisitos são decorrentes de mudanças no ambiente em que o programa é executado, do surgimento de ameaças cibernéticas e de leis ou normas técnicas nas quais ele se enquadra, por exemplo.Este último cenário nos ilustra muito bem o conceito de manutenção adaptativa. Nas instituições financeiras que atuam junto ao Banco Central do Brasil, foi criada, em 2018, a Resolução Bacen 4658, que estabelece políticas e padrões de segurança. Logo, podemos imaginar a quantidade de sistemas que receberam atualizações adaptativas nesse sentido.
 
 ## 
