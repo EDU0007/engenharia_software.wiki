@@ -12,7 +12,7 @@ As fases do modelo em cascata são executadas em ````sequência```, ou seja, uma
 
 ![Modelo cascata](http://jkolb.com.br/wp-content/uploads/2013/11/cascata_pressman.png)
 
-O modelo em cascata possui três problemas que devem levados em consideração e que são mostrados abaixo de acordo com Oliveira (2013):
+O modelo em cascata ```possui três problemas que devem levados em consideração```` e que são mostrados abaixo de acordo com Oliveira (2013):
 
 • Projetos reais raramente seguem a estrutura de fluxos em sequência ordenados como no modelo em cascata. E por não possuir muita flexibilidade as modificações podem causar confusão à medida que a equipe do projeto prossegue;
 
@@ -23,7 +23,7 @@ O modelo em cascata possui três problemas que devem levados em consideração e
 
                                                           2-Modelo de Desenvolvimento Evolucionário
 
-O modelo de desenvolvimento evolucionário representa o desenvolvimento do software desde o protótipo inicial. Neste modelo o cliente participa de todas as fases do desenvolvimento do software.
+O modelo de desenvolvimento evolucionário representa o desenvolvimento do software desde o ```protótipo inicial```. Neste modelo o cliente participa de todas as fases do desenvolvimento do software.
 
  
 ![ModeloEvolucionario](https://slideplayer.com.br/slide/1689215/6/images/11/Modelo+Evolucion%C3%A1rio+Especifica%C3%A7%C3%A3o+Vers%C3%A3o+inicial+Esbo%C3%A7o.jpg)
@@ -40,7 +40,7 @@ Esse modelo possui algumas vantagens de acordo com Oliveira (2013):
 
 O modelo em espiral é um modelo que trabalha o tempo todo com riscos e dividi o projeto em outros menores. O movimento em espiral possui uma estrutura que dá base para se tentar chegar ao fim do projeto com todos, ou quase todos, os riscos eliminados.
 
-O modelo em espiral procura sempre dar as bases para que todos os requisitos do projeto estejam bem definidos e entendidos por todos da equipe inclusive pelo cliente. Com essa estrutura o produto vai sendo desenvolvido e com o tempo surgem versões do software para averiguação e reconhecimento de problemas.
+O modelo em ```espiral procura sempre dar as bases para que todos os requisitos do projeto estejam bem definidos``` e entendidos por todos da equipe inclusive pelo cliente. Com essa estrutura o produto vai sendo desenvolvido e com o tempo surgem versões do software para averiguação e reconhecimento de problemas.
 ![MODELO ESPIRAL](https://3.bp.blogspot.com/_nXG1G_WN598/SMq-7N62xkI/AAAAAAAAAAc/PYE8UG_vfy0/s320/espiral.JPG)
 
 De acordo com Oliveira (2013), o modelo em espiral foi desenvolvido para resolver os seguintes problemas:
