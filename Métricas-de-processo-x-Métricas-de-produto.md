@@ -1,1 +1,2 @@
-#
+# Métricas de Processo
+Indicadores de processo permitem à organização de engenharia de software ter idéia da eficácia de um processo existente. Elas permitem aos gerentes e profissionais avaliarem o que funciona e o que não funciona, as métricas de processo são coletadas ao longo de todos os projetos e durante longos períodos com o objetivo de fornecer indicadores que levem ao aperfeiçoamento do processo de software a longo prazo.
