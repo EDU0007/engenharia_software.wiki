@@ -15,6 +15,7 @@
 - [ ]   [Tipos de Manutenção](https://github.com/EDU0007/engenharia_software/wiki/TIPOS-DE-MANUTEN%C3%87%C3%83O)
 - [ ]   [Métricas de processo x Métricas de produto](https://github.com/EDU0007/engenharia_software/wiki/M%C3%A9tricas-de-processo-x-M%C3%A9tricas-de-produto) 
 
+
                                                       ----- --Componentes-- -----
 * [Eduardo Santana dos santos](https://github.com/EDU0007)
 * [Rhassan Rodrigues Santos](https://github.com/Rhassancoding)
@@ -22,6 +23,7 @@
 * [Geovany Fonseca De Souza](https://github.com/geovany03)
 * [Gustavo Fernandes Ferreira](https://github.com/ffgusttavo)
 * [Igor Nascimento Rodrigues](https://github.com/hygorr23)
+* []()
 
 >OBS:Trabalho a fins de Obter Nota
 
