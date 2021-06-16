@@ -16,7 +16,7 @@
 - [ ]   [Métricas de processo x Métricas de produto](https://github.com/EDU0007/engenharia_software/wiki/M%C3%A9tricas-de-processo-x-M%C3%A9tricas-de-produto) 
 - [ ]   [Diagramas de UML em Engenharia de Software.](https://github.com/EDU0007/engenharia_software/wiki/Diagramas-de-UML-em-Engenharia-de-Software.)
 
-- [ ]    [INTELIGENCIA ARTIFICAIL NO TRANSITO DE IMPERATRIZ](https://github.com/EDU0007/engenharia_software/wiki/INTELIGENCIA-ARTIFICIAL-EM-IMPERATRIZ)
+- [ ]    [INTELIGENCIA ARTIFICAIL NO TRANSITO DE IMPERATRIZ](https://github.com/EDU0007/engenharia_software/wiki/INTELIGENCIA-ARTIFICIAL-NO-TRANSITO-EM-IMPERATRIZ)
 
                                                       ----- --Componentes-- -----
 * [Eduardo Santana dos santos](https://github.com/EDU0007)
