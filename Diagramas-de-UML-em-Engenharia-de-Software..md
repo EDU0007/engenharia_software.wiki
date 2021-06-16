@@ -113,3 +113,5 @@ Links
 
 Ligações são as linhas que conectam duas formas de um diagrama de objetos, uma a outra. O diagrama de objetos corporativo abaixo mostra como departamentos são ligados no organograma tradicional.
 ![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-an-object-diagram-in-UML/Object-Diagram-Example-3-700x350@2x.png)
+
+Aluno:![Igor Rodrigues]()
