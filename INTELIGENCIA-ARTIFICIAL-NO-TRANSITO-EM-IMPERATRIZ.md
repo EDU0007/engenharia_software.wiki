@@ -9,6 +9,6 @@ O objetivo é basicamente, analisar o transito de imperatriz e oferecer uma rota
 
 
 # DIAGRAMA
-[Diagrama De Classes]()
+[Diagrama De Classes](https://github.com/EDU0007/engenharia_software/wiki/Diagrama-INTELIGENCIA-ARTIFICIAL-NO-TRANSITO-EM-IMPERATRIZ)
 
 Casos de Uso, Classe, Objeto, Atividade e Estado
