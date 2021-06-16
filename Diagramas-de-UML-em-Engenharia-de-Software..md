@@ -10,22 +10,10 @@ Você pode modelar praticamente qualquer tipo de aplicativo, executando em qualq
 
 ## Porque usar?
 
-O objetivo de um diagrama da UML é passar uma mensagem de maneira padronizada, onde todos os receptores deste mensagem entendem o padrão usado.
-
-É o famoso: “entendeu ou quer que desenha?” 🙂
-
-Imagine que numa mesma sala, sem internet e telefone, estão três pessoas que só falam seu idioma nativo: um chinês, um francês, e um brasileiro.
-
-Nesta sala tem apenas papel e lápis. O francês quer um café.
-
+   O objetivo de um diagrama da UML é passar uma mensagem de maneira padronizada, onde todos os receptores deste mensagem entendem o padrão usado. É o famoso: “entendeu ou quer que desenha?”. Imagine que numa mesma sala, sem internet e telefone, estão três pessoas que só falam seu idioma nativo: um chinês, um francês, e um brasileiro.
+Nesta sala tem apenas papel e lápis. O francês quer um café. 
 Qual será a maneira mais eficiente, considerando os recursos disponíveis na sala, para o francês passar a mensagem “quero um café”?
-
-Talvez fazendo um desenho de uma xícara de café! 😉
-
+Talvez fazendo um desenho de uma xícara de café! 
 Deixar isso claro, de maneira simples, objetiva, transparente e pragmática, é comunicar-se bem.
-
-Levando o raciocínio acima para projetos de software, a UML deve ser utilizada para comunicar o que se quer e/ou como se quer, de maneira eficiente.
-
-No passado utilizou-se UML muito para documentar software existente, fazer projeto preditivo de sistema (ou seja, via diagrama documentar 100% do que deveria ser feito) etc. Isso quase nunca é viável.
-
-A UML serve para uma boa comunicação em equipes que produzem software, onde através do uso de diagramas adotamos uma linguagem que todos entendem, para deixar claro o que deve ser feito.
+Levando o raciocínio acima para projetos de software, a UML deve ser utilizada para comunicar o que se quer e/ou como se quer, de maneira eficiente. No passado utilizou-se UML muito para documentar software existente, fazer projeto preditivo de sistema (ou seja, via diagrama documentar 100% do que deveria ser feito) etc. Isso quase nunca é viável.
+   A UML serve para uma boa comunicação em equipes que produzem software, onde através do uso de diagramas adotamos uma linguagem que todos entendem, para deixar claro o que deve ser feito.
