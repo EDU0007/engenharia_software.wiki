@@ -42,3 +42,33 @@ Diagramas Comportamentais
         -De tempo: Descreve a mudança de estado ou condição de uma instância de uma classe ou seu papel durante o tempo.
 ![](https://www.infoescola.com/wp-content/uploads/2010/03/DiagramasdaUML.jpg)
 
+## Diagramas: Caso de uso.
+
+O que é diagrama de caso de uso?
+
+Na Linguagem de modelagem unificada (UML), o diagrama de caso de uso resume os detalhes dos usuários do seu sistema (também conhecidos como atores) e as interações deles com o sistema. Para criar um, use um conjunto de símbolos e conectores especializados. Um bom diagrama de caso de uso ajuda sua equipe a representar e discutir:
+
+    Cenários em que o sistema ou aplicativo interage com pessoas, organizações ou sistemas externos
+
+    Metas que o sistema ou aplicativo ajuda essas entidades (conhecidas como atores) a atingir
+
+    O escopo do sistema
+
+Quando usar o diagrama de caso de uso
+
+O diagrama de caso de uso não oferece muitos detalhes — não espere, por exemplo, que ele mostre a ordem em que os passos são executados. Em vez disso, um diagrama de caso de uso adequado dá uma visão geral do relacionamento entre casos de uso, atores e sistemas. Os especialistas recomendam usar o diagrama de caso de uso para complementar um caso de uso descrito em texto.
+
+UML é o kit de ferramentas de modelagem para criar o diagrama. O caso de uso é representado por uma forma oval rotulada. Bonecos palito representam os atores no processo, e a participação do ator no sistema é modelada com uma linha entre o ator e o caso de uso. Para representar o limite do sistema, desenhe uma caixa em torno do próprio caso de uso.
+
+O diagrama de caso de uso UML é ideal para:
+
+    Representar as metas de interações entre sistemas e usuários
+
+    Definir e organizar requisitos funcionais no sistema
+
+    Especificar o contexto e os requisitos do sistema
+
+    Modelar o fluxo básico de eventos no caso de uso
+
+![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-a-use-case-diagram-in-UML/UML_use_case_example-800x707.PNG)
+
