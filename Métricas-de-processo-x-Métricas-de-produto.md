@@ -27,3 +27,5 @@ Nesse sentido Sommerville (2008) divide as métricas de produtos em duas classes
 Um dos maiores problemas da coleta de dados sobre software e projetos de software reside no fato de que os dados podem ser interpretados de forma equivocada levando a resultados incorretos. A interpretação dos dados sobre um produto ou processo é um método incerto. Os elementos focados pela medição não estão isolados de seus ambientes, e mudanças nesse ambiente podem invalidar as comparações de dados. Além disso, as métricas variam de acordo com o projeto, com as metas da equipe de gerencia de qualidade, com o tipo de software que está em desenvolvimento.
 
 ![](https://slidetodoc.com/presentation_image_h/927e7dbbf2de762da0202ca7d98ff3b4/image-19.jpg)
+
+Aluno: [Igor Nascimento Rodrigues](https://github.com/hygorr23)
