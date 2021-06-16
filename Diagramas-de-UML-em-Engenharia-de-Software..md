@@ -103,12 +103,13 @@ Objetos são instâncias de uma classe. Por exemplo, se um “carro” for uma c
 Títulos de classe
 
 Títulos de classe são os atributos específicos de uma determinada classe. No diagrama de objetos de árvores genealógicas, títulos de classe incluem o nome, sexo e idade dos membros da família. Você pode listar títulos de classe como itens no objeto ou até mesmo nas propriedades do próprio objeto (tal como a cor).
+![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/UML-object-diagram-tutorial/Object_Diagram.PNG)
 
-Diagrama de objetos - Títulos de classe
+
 Atributos de classe
 
 Atributos de classe são representados por um retângulo com duas abas que indicam um elemento de software.
 Links
 
 Ligações são as linhas que conectam duas formas de um diagrama de objetos, uma a outra. O diagrama de objetos corporativo abaixo mostra como departamentos são ligados no organograma tradicional.
-Diagrama de objetos - Ligação de objetos
+![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-an-object-diagram-in-UML/Object-Diagram-Example-3-700x350@2x.png)
