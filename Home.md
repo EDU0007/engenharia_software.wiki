@@ -14,6 +14,7 @@
 - [ ]   [Requisitos de Software e Engenharia de Requisitos](https://github.com/EDU0007/engenharia_software/wiki/Requisitos-de-Software-e-Engenharia-de-Requisitos) 
 - [ ]   [Tipos de Manutenção](https://github.com/EDU0007/engenharia_software/wiki/TIPOS-DE-MANUTEN%C3%87%C3%83O)
 - [ ]   [Métricas de processo x Métricas de produto](https://github.com/EDU0007/engenharia_software/wiki/M%C3%A9tricas-de-processo-x-M%C3%A9tricas-de-produto) 
+- [ ]   [Diagramas de UML em Engenharia de Software.](https://github.com/EDU0007/engenharia_software/wiki/Diagramas-de-UML-em-Engenharia-de-Software.)
 
 
                                                       ----- --Componentes-- -----
