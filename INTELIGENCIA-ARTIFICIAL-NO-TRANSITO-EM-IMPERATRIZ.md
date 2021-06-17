@@ -12,9 +12,7 @@
 
 
 
-#  OBS:Acesse o Link Abaixo para Visualizar os `Diagramas`
-
-[>>Page 2](https://github.com/EDU0007/engenharia_software/wiki/Diagramas-do-Projeto)
+# Visualize os `Diagramas`
 
 Casos de Uso, Classe, Objeto, Atividade e Estado
 
