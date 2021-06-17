@@ -1,7 +1,5 @@
 # Tipos de Manutenção
 
-![](http://www.leandromtr.com/wp-content/uploads/2019/05/img-tipos-de-manutencao-de-software.png)
-
 ## Corretiva
 * Modificações no software para corrigir defeitos
 * Ex: defeitos em requisitos, projeto, código… 
