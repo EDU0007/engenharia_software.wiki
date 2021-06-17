@@ -40,7 +40,6 @@ Diagramas Comportamentais
         -Geral interação: Variação dos diagramas de atividades que fornece visão geral dentro do sistema ou processo do negócio.
         -De comunicação: Associado ao diagrama de Seqüência, complementando-o e concentrando-se em como os objetos estão vinculados.
         -De tempo: Descreve a mudança de estado ou condição de uma instância de uma classe ou seu papel durante o tempo.
-![](https://www.infoescola.com/wp-content/uploads/2010/03/DiagramasdaUML.jpg)
 
 ## Diagramas: Caso de uso.
 
@@ -70,7 +69,7 @@ O diagrama de caso de uso UML é ideal para:
 
     Modelar o fluxo básico de eventos no caso de uso
 
-![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-a-use-case-diagram-in-UML/UML_use_case_example-800x707.PNG)
+
 
 ## Diagrama de Classes
 
@@ -82,8 +81,7 @@ A forma de classe em si consiste em um retângulo com três linhas. A linha supe
 
 Diagrama de classe para um sistema de caixa eletrônico
 
-Caixas eletrônicos são simples apenas por fora: embora os clientes precisem apenas pressionar alguns botões para receber seu dinheiro, existem muitas camadas de segurança que um caixa eletrônico seguro e eficaz deve satisfazer para evitar fraude e oferecer valor aos clientes do banco. As diversas partes humanas e inertes de um sistema de caixa eletrônico são ilustradas por este diagrama de fácil leitura — cada classe tem seu título, e seus atributos estão listados abaixo.
-![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/class-diagram-for-ATM-system-UML/Class-Diagram-ATM-system-750x660.png)
+Caixas eletrônicos são simples apenas por fora: embora os clientes precisem apenas pressionar alguns botões para receber seu dinheiro, existem muitas camadas de segurança que um caixa eletrônico seguro e eficaz deve satisfazer para evitar fraude e oferecer valor aos clientes do banco. As diversas partes humanas e inertes de um sistema de caixa eletrônico são ilustradas por um diagrama de fácil leitura. 
 
 ## Diagrama de Objetos
 
@@ -92,7 +90,7 @@ Um diagrama de objetos UML representa uma instância específica de um diagrama 
 Um diagrama de objetos incide sobre os atributos de um conjunto de objetos, e como eles se relacionam entre si. Por exemplo, neste diagrama de objetos abaixo, as três contas bancárias estão relacionadas ao próprio banco. Os nomes da classe mostram os tipos de contas (poupança, corrente e de cartão de crédito) que um determinado cliente poderia ter neste banco. Os atributos de classe são diferentes para cada tipo de conta. Por exemplo, o objeto do cartão de crédito possui um limite de crédito, enquanto a poupança e a conta corrente possuem taxas de juros.
 
 Diagramas de objetos não são usados apenas em casos de uso bancário. Você pode criar um diagrama de objetos para árvores genealógicas, departamentos corporativos ou qualquer outro sistema com partes inter-relacionadas.
-![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-an-object-diagram-in-UML/Object-Diagram-Example-4-750x400@2x.png)
+
 
 Elementos de diagramas de objetos
 
@@ -103,15 +101,12 @@ Objetos são instâncias de uma classe. Por exemplo, se um “carro” for uma c
 Títulos de classe
 
 Títulos de classe são os atributos específicos de uma determinada classe. No diagrama de objetos de árvores genealógicas, títulos de classe incluem o nome, sexo e idade dos membros da família. Você pode listar títulos de classe como itens no objeto ou até mesmo nas propriedades do próprio objeto (tal como a cor).
-![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/UML-object-diagram-tutorial/Object_Diagram.PNG)
-
 
 Atributos de classe
 
 Atributos de classe são representados por um retângulo com duas abas que indicam um elemento de software.
-Links
 
-Ligações são as linhas que conectam duas formas de um diagrama de objetos, uma a outra. O diagrama de objetos corporativo abaixo mostra como departamentos são ligados no organograma tradicional.
-![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-an-object-diagram-in-UML/Object-Diagram-Example-3-700x350@2x.png)
+
+Ligações são as linhas que conectam duas formas de um diagrama de objetos, uma a outra. O diagrama de objetos corporativo mostra como departamentos são ligados no organograma tradicional.
 
 Aluno: [Igor Nascimento Rodrigues](https://github.com/hygorr23)
