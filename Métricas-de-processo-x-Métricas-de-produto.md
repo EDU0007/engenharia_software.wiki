@@ -12,7 +12,7 @@ Medimos a eficácia de um processo de software indiretamente – originamos um c
 As saídas incluem – medidas de erros descobertos antes da entrega do software, defeitos entregues aos usuários finais e por ele relatados, produtividade dos produtos de trabalho entregues, esforço humano despendido, tempo gasto, cumprimento de cronograma e outras medidas.
 
 Algumas dessas medidas, tais como defeitos entregues aos usuários finais, só podem ser utilizadas para avaliar o processo, enquanto que outras, tais como erros descobertos antes da entrega do software, podem ser utilizados para avaliar tanto o processo quanto um projeto em específico.
-![](https://lh5.googleusercontent.com/DYFih1l44GJUEtesgktL2XTbkPehWm1dlQPUBmyrJD-GSnHq5O-rmLo76jQejcKwWzniOPYvCBL5zvxyh6_svBM_fPLs6MLpgYtV_oV_RX4fybupQQPloIafs6ByxgzKr0DxQF3J)
+
 
 Métricas de Produto.
 
@@ -26,6 +26,6 @@ Nesse sentido Sommerville (2008) divide as métricas de produtos em duas classes
 
 Um dos maiores problemas da coleta de dados sobre software e projetos de software reside no fato de que os dados podem ser interpretados de forma equivocada levando a resultados incorretos. A interpretação dos dados sobre um produto ou processo é um método incerto. Os elementos focados pela medição não estão isolados de seus ambientes, e mudanças nesse ambiente podem invalidar as comparações de dados. Além disso, as métricas variam de acordo com o projeto, com as metas da equipe de gerencia de qualidade, com o tipo de software que está em desenvolvimento.
 
-![](https://slidetodoc.com/presentation_image_h/927e7dbbf2de762da0202ca7d98ff3b4/image-19.jpg)
+
 
 Aluno: [Igor Nascimento Rodrigues](https://github.com/hygorr23)
