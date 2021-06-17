@@ -1,6 +1,6 @@
  ```SOBRE O PROJETO:```
 
-*modelo*O objetivo é usar tecnologia especificamente IA para automatizar o processo de trafego de veiculos
+*modelo* O objetivo é usar tecnologia especificamente IA para automatizar o processo de trafego de veiculos
 
 
 ### OBJETIVO:
