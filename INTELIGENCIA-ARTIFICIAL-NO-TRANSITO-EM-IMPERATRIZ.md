@@ -6,7 +6,7 @@
 
 
 ### OBJETIVO:
-*modelo*O objetivo é basicamente, analisar o transito de imperatriz e oferecer uma rota mais alternativa ao condutor, com o intuito de evitar congestionamento, perca de tempo e consequentemente diminuindo os riscos de acidentes. 
+    O objetivo é analisar o transito de imperatriz e oferecer uma rota mais alternativa ao condutor, com o intuito de evitar congestionamento, perca de tempo e consequentemente diminuindo os riscos de acidentes. Com a rotas fornecidas pela IA o condutor levará menos tempo de viagem, levando em consideração as condições de transito no momento oportuno.
 
 
 
