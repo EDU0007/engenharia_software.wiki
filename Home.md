@@ -1,8 +1,6 @@
-# # Welcome to the engenharia_software(Sem Grupos) wiki!
+## Welcome to  wiki the engenharia_software!
 
 ![Facimp](https://d3pwz8qrais8b7.cloudfront.net/portal-wyden/public/logo/logo-facimp-2020.png?T1NqKWb39XSnLnhy2PWNESzu8QCbaDja)
-
-   [FACIMP EDUQS](https://www.wyden.com.br/facimp/)
 
 
 # Disciplina: Engenharia de Software/WYF0522
