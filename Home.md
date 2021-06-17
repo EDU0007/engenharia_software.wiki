@@ -1,4 +1,4 @@
-### Welcome to  wiki the engenharia_software!
+# <h2 aling="center"> Welcome to  wiki the engenharia_software! </h2>
 
 ![Facimp](https://d3pwz8qrais8b7.cloudfront.net/portal-wyden/public/logo/logo-facimp-2020.png?T1NqKWb39XSnLnhy2PWNESzu8QCbaDja)
 
@@ -14,10 +14,10 @@
 - [ ]   [Métricas de processo x Métricas de produto](https://github.com/EDU0007/engenharia_software/wiki/M%C3%A9tricas-de-processo-x-M%C3%A9tricas-de-produto) 
 - [ ]   [Diagramas de UML em Engenharia de Software.](https://github.com/EDU0007/engenharia_software/wiki/Diagramas-de-UML-em-Engenharia-de-Software.)
 
-- [ ]    [INTELIGENCIA ARTIFICAIL NO TRANSITO DE IMPERATRIZ](https://github.com/EDU0007/engenharia_software/wiki/INTELIGENCIA-ARTIFICIAL-NO-TRANSITO-EM-IMPERATRIZ)
+- [ ]    [Inteligência Artificial no Transito De Imperatriz](https://github.com/EDU0007/engenharia_software/wiki/INTELIGENCIA-ARTIFICIAL-NO-TRANSITO-EM-IMPERATRIZ)
 
 
 
->OBS:Trabalho a fins de Obter Nota
+>OBS: Trabalho a fins de Obter Nota
 
 
