@@ -15,3 +15,6 @@ Casos de Uso, Classe, Objeto, Atividade e Estado
 
 ## Diagrama de Atividade
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/diagrama%20atividade.png)
+
+## Diagrama De Objeto
+![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/uml.png)
