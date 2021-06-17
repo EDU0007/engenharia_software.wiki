@@ -1,4 +1,4 @@
- ```SOBRE O PROJETO:```
+### SOBRE O PROJETO:
    O projeto consiste na utilização de um IA(Inteligência Artificial) para a automatização do trafego em Imperatriz.
    A IA irá analisar as rotas dos condutores comparando como a densidade de veículos nessa rota, e retornado uma rota mais viável para o usuário, desse forma descongestionará as principais vias de cidade. 
    A IA irá aprender as trajetórias dos condutores levando em consideração horários e dias úteis(dias de trabalho), assim as rotas dada pela IA serão mais bem planejadas e mais eficientes.  
