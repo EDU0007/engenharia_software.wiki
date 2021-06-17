@@ -12,7 +12,7 @@
 
 
 
-# DIAGRAMAS OBS:Acesse o Link Abaixo para Visualizar
+#  OBS:Acesse o Link Abaixo para Visualizar os `Diagramas`
 
-[Page 2](https://github.com/EDU0007/engenharia_software/wiki/Diagramas-do-Projeto)
+[>>Page 2](https://github.com/EDU0007/engenharia_software/wiki/Diagramas-do-Projeto)
 
