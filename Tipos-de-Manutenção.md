@@ -9,6 +9,7 @@ outros problemas como aumento de
 complexidade e outros efeitos cascatas.
 
 ## Adaptativa
+Adaptação no software para acomodar as constantes mudanças ocorridas em seu ambiente externo, essas mudanças podem ser em regras de negócio, constituição e leis que tenha consequências a funções do sistema, assim como a criação de uma nova plataforma de hardware, podendo ser uma nova geração de processadores, ou periféricos na qual o software consiga aproveitar seus recursos, além de uma nova versão de um sistema operacional que possa não ser totalmente compatível ao software.
 * Adaptações para manter o software usável
 devido às alterações no ambiente externo. 
 * Ocorre pois ambiente está em constante
@@ -19,6 +20,7 @@ bibliotecas, frameworks, hardware…
 no software para acomodar o novo SO.
 
 ## Perfectiva (ou Evolutiva)
+Modificações não previstas no documento de requisitos original do software. Tem por intuito melhorar a qualidade do software, acrescentando novas funcionalidades, melhorando seu desempenho, ou até mesmo modificando seu código-fonte buscando obter melhor legibilidade ou adequação a alguns paradigmas de programação.
 * Modificações para fornecer melhorias aos
 usuários. 
 * Expande os requisitos do sistema.
@@ -27,6 +29,7 @@ solicitam melhorias além do escopo inicial.
 * Ex: novas funcionalidades.
 
 ## Preventiva
+Alterações no software buscando melhorar a confiabilidade ou oferecer uma estrutura melhor para futuras manutenções. A manutenção preventiva parte de uma observação reconhecida pelos mantenedores sobre o que poderá gerar algum tipo de erro no software, desta forma tal erro será tratado antes que um problema venha a ocorrer.
 * Modificações no software para prevenir potenciais
 problemas no futuro.
 * Lida com o deterioramento de estruturas, previne
