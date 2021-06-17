@@ -12,3 +12,6 @@
 [Diagrama De Classes](https://github.com/EDU0007/engenharia_software/wiki/Diagrama-INTELIGENCIA-ARTIFICIAL-NO-TRANSITO-EM-IMPERATRIZ)
 
 Casos de Uso, Classe, Objeto, Atividade e Estado
+
+## Diagrama de Atividade
+![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/diagrama%20atividade.png)
