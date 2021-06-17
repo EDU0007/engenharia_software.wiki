@@ -18,14 +18,7 @@
 
 - [ ]    [INTELIGENCIA ARTIFICAIL NO TRANSITO DE IMPERATRIZ](https://github.com/EDU0007/engenharia_software/wiki/INTELIGENCIA-ARTIFICIAL-NO-TRANSITO-EM-IMPERATRIZ)
 
-                                                      ----- --Componentes-- -----
-* [Eduardo Santana dos santos](https://github.com/EDU0007)
-* [Rhassan Rodrigues Santos](https://github.com/Rhassancoding)
-* [Ismael Aquino Castelo Branco](https://github.com/aquino-mael)
-* [Geovany Fonseca De Souza](https://github.com/geovany03)
-* [Gustavo Fernandes Ferreira](https://github.com/ffgusttavo)
-* [Igor Nascimento Rodrigues](https://github.com/hygorr23)
-* [Isaque Silva de Sousa](https://github.com/isaquesil)
+
 
 >OBS:Trabalho a fins de Obter Nota
 
