@@ -16,3 +16,4 @@ Casos de Uso, Classe, Objeto, Atividade e Estado
 
 ## Diagrama de estado
 
+![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/Diagrama%20de%20estado.png)
