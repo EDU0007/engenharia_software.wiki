@@ -1,6 +1,7 @@
 # Tipos de Manutenção
 
 ## Corretiva
+Correção de erros no software que não foram identificados na fase teste, caso exista uma fase teste no software, em determinadas situações esses erros podem não atrapalhar a execução do software e não acarretar maiores preocupações, já que este pode ser solucionado por meio de simples reparos, no entanto pode haver casos mais complexos que necessite de um reparo temporário, para apagar o incêndio com o objetivo de o software voltar a executar suas funções básicas e que haja tempo a seus mantenedores para conseguir solucionar o erro em sua totalidade e assim disponibilizá-lo em uma nova versão.
 * Modificações no software para corrigir defeitos
 * Ex: defeitos em requisitos, projeto, código… 
 * Devido a sua natureza “ad hoc”, pode gerar
