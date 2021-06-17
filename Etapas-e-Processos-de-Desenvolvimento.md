@@ -7,7 +7,6 @@
 * Testes
 * Implantação
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTruSSr22VypVpuScMvyWx_rQsuXGFiKghs6S58qRT4gPU4yWuI-VHA1OIpWFtuslWWxJY&usqp=CAU)
 
 ### 1. Levantamento de Requisitos
 > Esta atividade tem como objetivo, compreender o problema, dando aos desenvolvedores e usuários, a mesma visão do que deve ser construído para resolução do problema. Desenvolvedores e clientes, em conjunto, buscam levantar e priorizar as necessidades dos futuros usuários do software.
