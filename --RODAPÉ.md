@@ -1,1 +1,0 @@
-¢copyright of [enhenharia de software](https://github.com/EDU0007/engenharia_software)
