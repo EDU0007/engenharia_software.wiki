@@ -29,7 +29,9 @@ Casos de Uso, Classe, Objeto, Atividade e Estado
 
 
 
->Na Imagem acima aborda sobre o Diagrama de Caso De Uso na qual este Modelo é responsável por representar de forma gráfica ou descrever eventos ações em conjunto! Na qual Inicialmente temos a IA(Inteligência Artificial) que é responsável por acessar as informações do Usuário, após isso, será verificado sua posição e Rotas usadas ao decorrer do tempo, assim será feito uma análise de acordo com esses pontos, logo o mesmo deve ser notificado quanto a melhor alternativa onde o ganho de tempo e diminuição da probabilidades de acidentes venha ocorrer.
+>Na Imagem acima aborda sobre o Diagrama temos um diagrma de classe que referencia o modelo que iremos bordar no sistema feito
+onde usaremos as classes e metodos para facilitar a logica do projeto!
+
 
 ## Diagrama De Objeto
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/uml.png)
