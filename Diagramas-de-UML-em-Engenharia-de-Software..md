@@ -69,6 +69,7 @@ O diagrama de caso de uso UML é ideal para:
 
     Modelar o fluxo básico de eventos no caso de uso
 
+![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/what-is-a-use-case-diagram-in-UML/UML_use_case_example-800x707.PNG)
 
 
 ## Diagrama de Classes
