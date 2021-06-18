@@ -36,7 +36,7 @@ onde usaremos as classes e métodos para facilitar a logica do projeto, onde a c
 
 ## Diagrama De Objeto
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/uml.png)
->No diagrama mostrado acima podemos perceber uma semelhança com o diagrama de classe, pois ela representa uma instância específica do diagrama de classe. Um diagrama de objetos incide sobre os atributos de um conjunto de objetos, e como eles se relacionam entre si. Como podem ver no exemplo a IA que tem três objetos com seus respectivos atributos formando um ciclo de informações que é levada ao usuário.    
+>No diagrama mostrado acima podemos perceber uma semelhança com o diagrama de classe, pois ela representa uma instância específica do diagrama de classe. Um diagrama de objetos incide sobre os atributos de um conjunto de objetos, e como eles se relacionam entre si. Como podem ver no exemplo a IA que tem três objetos com seus respectivos atributos formando um ciclo de informações que são levadas ao usuário.   
 
 ## Diagrama de Atividade
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/diagrama%20atividade.png)
