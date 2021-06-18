@@ -12,7 +12,7 @@
 
 
 
-# Visualize os `Diagramas`
+# Diagramas
 
 Casos de Uso, Classe, Objeto, Atividade e Estado
 
