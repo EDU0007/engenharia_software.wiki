@@ -29,6 +29,7 @@ Casos de Uso, Classe, Objeto, Atividade e Estado
 
 ## Diagrama de Atividade
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/diagrama%20atividade.png)
+
 Esse diagrama ser para descrever o comportamento do sistema. O diagrama começa como uma bola preta que representa o inicio do processo, o campo da IA seguem em direção ao usuário pegando suas informações, em seguida no campo Rotas será verificado as rotas, localização, destinos e etc, do usuário. Os dados de verificação é mandado para o campo analise onde a melhor rota será calculada e mandada de volta pro usuário.  
 
 ## Diagrama de estado
