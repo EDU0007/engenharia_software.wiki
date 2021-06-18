@@ -82,6 +82,7 @@ A forma de classe em si consiste em um retângulo com três linhas. A linha supe
 Diagrama de classe para um sistema de caixa eletrônico
 
 Caixas eletrônicos são simples apenas por fora: embora os clientes precisem apenas pressionar alguns botões para receber seu dinheiro, existem muitas camadas de segurança que um caixa eletrônico seguro e eficaz deve satisfazer para evitar fraude e oferecer valor aos clientes do banco. As diversas partes humanas e inertes de um sistema de caixa eletrônico são ilustradas por um diagrama de fácil leitura. 
+![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/class-diagram-for-ATM-system-UML/Class-Diagram-ATM-system-750x660.png)
 
 ## Diagrama de Objetos
 
