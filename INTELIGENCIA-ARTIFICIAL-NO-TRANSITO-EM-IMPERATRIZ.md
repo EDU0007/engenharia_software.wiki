@@ -48,3 +48,7 @@ onde usaremos as classes e métodos para facilitar a logica do projeto, onde a c
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/Diagrama%20de%20estado.png)
 
 
+
+>Na Imagem acima aborda sobre o diagrama de Estado também conhecido como como diagrama de máquina de estado é um tipo de diagrama comportamental na Linguagem de modelagem unificada (UML) que mostra transições entre vários objetos. O diagrama começa  com uma bola preta que representa o inicio do processo, a IA (Inteligência Artificial) acessa os dados do campo do Usuário e logo a pôs verifica as rotas, o campo rotas envia os dados para o campo analise, e o campo analise retorna o resultado para o Usuário.
+
+
