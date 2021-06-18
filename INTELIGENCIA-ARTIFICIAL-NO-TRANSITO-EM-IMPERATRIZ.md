@@ -29,8 +29,9 @@ Casos de Uso, Classe, Objeto, Atividade e Estado
 
 
 
->Na Imagem acima aborda sobre o Diagrama temos um diagrma de classe que referencia o modelo que iremos bordar no sistema feito
-onde usaremos as classes e metodos para facilitar a logica do projeto!
+>Na Imagem acima aborda sobre o diagrma de classe que referencia o modelo que iremos bordar no sistema feito
+onde usaremos as classes e metodos para facilitar a logica do projeto, onde a classe IA ira inicializar todo o processo e as demais 
+|Usuario,rotas e analise iram fazer a logica passada de uma para outra por meio de paranmetro!!!
 
 
 ## Diagrama De Objeto
