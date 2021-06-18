@@ -29,18 +29,19 @@ Casos de Uso, Classe, Objeto, Atividade e Estado
 
 
 
->Na Imagem acima aborda sobre o diagrma de classe que referencia o modelo que iremos bordar no sistema feito
-onde usaremos as classes e metodos para facilitar a logica do projeto, onde a classe IA ira inicializar todo o processo e as demais 
-|Usuario,rotas e analise iram fazer a logica passada de uma para outra por meio de paranmetro!!!
+>Na Imagem acima aborda sobre o diagrama de classe que referencia o modelo que iremos bordar no sistema feito
+onde usaremos as classes e métodos para facilitar a logica do projeto, onde a classe IA ira inicializar todo o processo e as demais 
+|Usuário, rotas e analise iram fazer a logica passada de uma para outra por meio de parâmetro!!!
 
 
 ## Diagrama De Objeto
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/uml.png)
+>No diagrama mostrado acima podemos perceber uma semelhança com o diagrama de classe, pois ela representa uma instância específica do diagrama de classe. Um diagrama de objetos incide sobre os atributos de um conjunto de objetos, e como eles se relacionam entre si. Como podem ver no exemplo a IA que tem três objetos com seus respectivos atributos formando um ciclo de informações que é levada ao usuário.    
 
 ## Diagrama de Atividade
 ![](https://raw.githubusercontent.com/EDU0007/engenharia_software/main/diagrama%20atividade.png)
 
-Esse diagrama ser para descrever o comportamento do sistema. O diagrama começa como uma bola preta que representa o inicio do processo, o campo da IA seguem em direção ao usuário pegando suas informações, em seguida no campo Rotas será verificado as rotas, localização, destinos e etc, do usuário. Os dados de verificação é mandado para o campo analise onde a melhor rota será calculada e mandada de volta pro usuário.  
+>Esse diagrama ser para descrever o comportamento do sistema. O diagrama começa como uma bola preta que representa o inicio do processo, o campo da IA seguem em direção ao usuário pegando suas informações, em seguida no campo Rotas será verificado as rotas, localização, destinos e etc, do usuário. Os dados de verificação é mandado para o campo analise onde a melhor rota será calculada e mandada de volta pro usuário.  
 
 ## Diagrama de estado
 
